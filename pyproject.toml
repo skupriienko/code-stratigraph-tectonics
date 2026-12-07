@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-stratigraph-tectonics"
+version = "0.1.0"
+description = "Geological and Materials-Science Code Analyzer: Stratigraph Sedimentary Layers, S-N Fatigue Defect Predictor, Tectonic Co-Change Shear-Stress, and CodeTopo Elevation"
+readme = "README.md"
+authors = [
+  { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
+]
+license = "Apache-2.0"
+requires-python = ">=3.11"
+keywords = [
+  "code-quality",
+  "git-history",
+  "stratigraphy",
+  "fatigue",
+  "tectonics",
+  "coupling",
+  "topography",
+  "static-analysis"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Rust",
+  "Topic :: Software Development :: Quality Assurance",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.scripts]
+code-stratigraph-tectonics = "code_stratigraph_tectonics.cli:main"
+code-stratigraph-tectonics-mcp = "code_stratigraph_tectonics.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+code_stratigraph_tectonics = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_configs = true
