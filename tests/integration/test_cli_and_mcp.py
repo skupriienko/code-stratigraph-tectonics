@@ -7,8 +7,8 @@ import json
 import subprocess
 from pathlib import Path
 
-from code_stratigraph_tectonics.cli import main as cli_main
-from code_stratigraph_tectonics.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from stratigraph.cli import main as cli_main
+from stratigraph.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 
 def test_integration_cli_end_to_end(tmp_path: Path) -> None:

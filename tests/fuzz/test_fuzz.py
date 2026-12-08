@@ -4,14 +4,14 @@ from __future__ import annotations
 
 import json
 
-from code_stratigraph_tectonics import (
+from stratigraph import (
     CommitRecord,
     analyze_stratigraph,
     compute_codetopo,
     detect_tectonic_faults,
     miner_fatigue_damage,
 )
-from code_stratigraph_tectonics.mcp_server import MAX_FRAME_BYTES, handle_request
+from stratigraph.mcp_server import MAX_FRAME_BYTES, handle_request
 
 
 def test_fuzz_empty_inputs_never_crash() -> None:

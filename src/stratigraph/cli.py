@@ -1,4 +1,4 @@
-"""CLI entrypoint for code-stratigraph-tectonics."""
+"""CLI entrypoint for stratigraph."""
 
 from __future__ import annotations
 
@@ -19,7 +19,7 @@ from .models import CommitRecord, FatigueCycle, ModuleCouplingInput
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="code-stratigraph-tectonics",
+        prog="stratigraph",
         description="Geological & Materials-Science Code Analyzer",
     )
     sub = parser.add_subparsers(dest="command", required=True)

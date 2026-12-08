@@ -2,11 +2,11 @@
 
 ## Reporting a Vulnerability
 
-We take the security of `code-stratigraph-tectonics` seriously. If you discover a security vulnerability, please **do not** open a public GitHub issue.
+We take the security of `stratigraph` seriously. If you discover a security vulnerability, please **do not** open a public GitHub issue.
 
 Instead, please report it privately via **GitHub Security Advisories**:
 
-- Report URL: `https://github.com/skupriienko/code-stratigraph-tectonics/security/advisories/new`
+- Report URL: `https://github.com/skupriienko/stratigraph/security/advisories/new`
 
 Please include:
 - A clear description of the vulnerability and its potential impact.

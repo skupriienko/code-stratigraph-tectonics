@@ -1,4 +1,4 @@
-"""Open-core dual-contour license guard for code-stratigraph-tectonics."""
+"""Open-core dual-contour license guard for stratigraph."""
 
 from __future__ import annotations
 

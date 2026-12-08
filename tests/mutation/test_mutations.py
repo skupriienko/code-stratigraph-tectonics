@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from code_stratigraph_tectonics import (
+from stratigraph import (
     CommitRecord,
     FatigueCycle,
     analyze_stratigraph,

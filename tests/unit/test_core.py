@@ -7,7 +7,7 @@ import hmac
 
 import pytest
 
-from code_stratigraph_tectonics import (
+from stratigraph import (
     CommitRecord,
     FatigueCycle,
     ModuleCouplingInput,

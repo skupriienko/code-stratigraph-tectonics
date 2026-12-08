@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "code-stratigraph-tectonics"
-version = "0.1.0"
-description = "Geological and Materials-Science Code Analyzer: Stratigraph Sedimentary Layers, S-N Fatigue Defect Predictor, Tectonic Co-Change Shear-Stress, and CodeTopo Elevation"
+name = "stratigraph"
+version = "0.1.1"
+description = "Stop shipping blind to hidden git-history decay: detect fossil APIs, S-N churn fatigue before defects hit, cross-boundary co-change shear faults, and coupling bottlenecks."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -37,14 +37,14 @@ classifiers = [
 dependencies = []
 
 [project.scripts]
-code-stratigraph-tectonics = "code_stratigraph_tectonics.cli:main"
-code-stratigraph-tectonics-mcp = "code_stratigraph_tectonics.mcp_server:main"
+stratigraph = "stratigraph.cli:main"
+stratigraph-mcp = "stratigraph.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-code_stratigraph_tectonics = ["py.typed"]
+stratigraph = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -64,6 +64,6 @@ warn_unused_configs = true
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/code-stratigraph-tectonics"
+Repository = "https://github.com/skupriienko/stratigraph"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/code-stratigraph-tectonics/issues"
+Issues = "https://github.com/skupriienko/stratigraph/issues"
