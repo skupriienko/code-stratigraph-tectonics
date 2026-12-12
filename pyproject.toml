@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=84.2.1"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "stratigraph"
-version = "0.1.1"
+version = "0.1.2"
 description = "Stop shipping blind to hidden git-history decay: detect fossil APIs, S-N churn fatigue before defects hit, cross-boundary co-change shear faults, and coupling bottlenecks."
 readme = "README.md"
 authors = [

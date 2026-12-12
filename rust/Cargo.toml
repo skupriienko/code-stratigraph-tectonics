@@ -1,6 +1,6 @@
 [package]
 name = "stratigraph_rs"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 license = "Apache-2.0"
 description = "Zero-dependency Rust core for Stratigraph strata, S-N fatigue, tectonic shear stress, and CodeTopo elevation"
